@@ -1,3 +1,3 @@
-Welcome to the scuffle wiki!
+We dont use github wikis due to the lack of support for PRs.
 
-Here you can find the documentation for the inner workings of the streaming platform.
+If you want to read anything checkout our [README.md on main](https://github.com/ScuffleTV/scuffle#readme)!
